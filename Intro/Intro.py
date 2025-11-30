@@ -1,1 +1,7 @@
-print("Hello World")
+# print("Hello World")
+print("Welcome to the world of programming!")
+print(4)
+print("Hello Python \n")
+print("hello",5)
+print("welcome to", end= "*")
+print("test")
